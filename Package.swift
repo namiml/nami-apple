@@ -18,8 +18,8 @@ let package = Package(
         // Nami is a binary XCFramework
         .binaryTarget(
             name: "NamiApple",
-            url: "https://packages.namiml.com/NamiSDK/Apple/3.4.14/NamiApple.xcframework-3.4.14.zip",
-            checksum: "9b39a92ad0b36ce4c21bca50ca21205200157022cd192208a7d3e3365ceb8740"
+            url: "https://packages.namiml.com/NamiSDK/Apple/3.5.0/NamiApple.xcframework-3.5.0-dev.202612312031.zip",
+            checksum: "daeb7d4e6478b2ed9e3a9c6b601ee7639e958fa0036e355ace81d6c27198f197"
         ),
     ]
 )
